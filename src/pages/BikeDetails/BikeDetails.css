@@ -1,0 +1,157 @@
+.bike-details-page {
+  max-width: 1300px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.bike-details-container {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 50px;
+
+  align-items: center;
+}
+
+.bike-image-section {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+}
+
+.bike-image-section img {
+  width: 100%;
+
+  height: 450px;
+
+  object-fit: contain;
+}
+
+.bike-info-section {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+}
+
+.bike-category {
+  display: inline-block;
+
+  background: #ff6b00;
+
+  color: white;
+
+  padding: 8px 16px;
+
+  border-radius: 20px;
+
+  margin-bottom: 15px;
+
+  font-size: 14px;
+}
+
+.bike-info-section h1 {
+  font-size: 3rem;
+
+  color: #1f2937;
+
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #ff6b00;
+
+  font-size: 2rem;
+
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #666;
+
+  line-height: 1.8;
+
+  margin-bottom: 30px;
+}
+
+.spec-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.spec-card {
+  background: #f8f9fa;
+
+  padding: 15px;
+
+  border-radius: 12px;
+}
+
+.spec-card h4 {
+  color: #ff6b00;
+
+  margin-bottom: 8px;
+}
+
+.spec-card p {
+  color: #1f2937;
+}
+
+.book-btn {
+  background: #ff6b00;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 30px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 600;
+}
+
+.book-btn:hover {
+  background: #e55f00;
+}
+
+.not-found {
+  text-align: center;
+
+  padding: 100px;
+}
+
+@media (max-width: 900px) {
+  .bike-details-container {
+    grid-template-columns: 1fr;
+  }
+
+  .bike-info-section h1 {
+    font-size: 2rem;
+  }
+
+  .bike-image-section img {
+    height: 300px;
+  }
+}

@@ -1,0 +1,92 @@
+.bikes-page {
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding: 30px 20px;
+}
+
+.bikes-page h1 {
+  color: #1f2937;
+
+  margin-bottom: 25px;
+
+  text-align: center;
+}
+
+.filter-container {
+  display: flex;
+
+  gap: 15px;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+
+  flex-wrap: wrap;
+}
+
+.filter-container input {
+  flex: 1;
+
+  min-width: 250px;
+
+  padding: 12px 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+}
+
+.filter-container select {
+  width: 180px;
+
+  padding: 12px 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  background: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+  outline: none;
+
+  border-color: #ff6b00;
+}
+
+.bike-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 25px;
+}
+
+.no-bikes {
+  text-align: center;
+
+  color: #ff6b00;
+
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .filter-container {
+    flex-direction: column;
+  }
+
+  .filter-container input,
+  .filter-container select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,18 @@
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bike-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bike-card {
+    width: 100%;
+  }
+}

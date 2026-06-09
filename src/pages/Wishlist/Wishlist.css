@@ -1,0 +1,162 @@
+.wishlist-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.wishlist-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.wishlist-header h1 {
+  font-size: 2.8rem;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.wishlist-header p {
+  color: #666;
+}
+
+.empty-garage {
+  background: white;
+  padding: 60px;
+  text-align: center;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+}
+
+.empty-garage h2 {
+  color: #ff6b00;
+  margin-bottom: 15px;
+}
+
+.garage-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.garage-card {
+  background: white;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+  transition: 0.3s;
+}
+
+.garage-card:hover {
+  transform: translateY(-4px);
+}
+
+.garage-image {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.garage-image img {
+  width: 100%;
+  height: 180px;
+
+  object-fit: contain;
+}
+
+.garage-details {
+  flex: 1;
+}
+
+.garage-details h2 {
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #ff6b00;
+  margin-bottom: 20px;
+}
+
+.specs {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.specs span {
+  color: #888;
+  font-size: 14px;
+}
+
+.specs p {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.garage-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.garage-actions button {
+  border: none;
+
+  padding: 12px 22px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.view-btn {
+  background: #1f2937;
+  color: white;
+}
+
+.remove-btn {
+  background: #ff6b00;
+  color: white;
+}
+
+.view-btn:hover {
+  background: #111827;
+}
+
+.remove-btn:hover {
+  background: #e55f00;
+}
+
+@media (max-width: 768px) {
+  .garage-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .garage-image {
+    width: 100%;
+  }
+
+  .specs {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .garage-actions {
+    justify-content: center;
+  }
+}
